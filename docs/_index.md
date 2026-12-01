@@ -18,6 +18,7 @@ The Cisco Meraki provider is available as a package in all Pulumi languages:
 ## Configuration Reference
 ### Required
 - `merakiDashboardApiKey` (String, Sensitive) Cisco  merakiDashboardApiKey to authenticate. If not set, it uses the MERAKI_DASHBOARD_API_KEY environment variable.
+### Optional
 
 - `merakiBaseUrl` (String) Cisco Meraki base URL, FQDN or IP. If not set, it uses the MERAKI_BASE_URL environment variable defaults is (<https://api.meraki.com/)>.
 - `merakiDebug` (String) Flag for Cisco Meraki to enable debugging. If not set, it uses the MERAKI_DEBUG environment variable defaults to `false`.
