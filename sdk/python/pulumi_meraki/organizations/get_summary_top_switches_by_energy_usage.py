@@ -138,9 +138,9 @@ def get_summary_top_switches_by_energy_usage(organization_id: Optional[_builtins
         t1=pulumi.get(__ret__, 't1'),
         timespan=pulumi.get(__ret__, 'timespan'))
 def get_summary_top_switches_by_energy_usage_output(organization_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                    t0: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    t1: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    timespan: pulumi.Input[Optional[Optional[_builtins.float]]] = None,
+                                                    t0: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    t1: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    timespan: pulumi.Input[Optional[_builtins.float]] = None,
                                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSummaryTopSwitchesByEnergyUsageResult]:
     """
     ## Example Usage

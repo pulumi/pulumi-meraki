@@ -202,14 +202,14 @@ def get_wireless_connection_stats(ap_tag: Optional[_builtins.str] = None,
         t1=pulumi.get(__ret__, 't1'),
         timespan=pulumi.get(__ret__, 'timespan'),
         vlan=pulumi.get(__ret__, 'vlan'))
-def get_wireless_connection_stats_output(ap_tag: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                         band: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_wireless_connection_stats_output(ap_tag: pulumi.Input[Optional[_builtins.str]] = None,
+                                         band: pulumi.Input[Optional[_builtins.str]] = None,
                                          serial: pulumi.Input[Optional[_builtins.str]] = None,
-                                         ssid: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                         t0: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                         t1: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                         timespan: pulumi.Input[Optional[Optional[_builtins.float]]] = None,
-                                         vlan: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+                                         ssid: pulumi.Input[Optional[_builtins.int]] = None,
+                                         t0: pulumi.Input[Optional[_builtins.str]] = None,
+                                         t1: pulumi.Input[Optional[_builtins.str]] = None,
+                                         timespan: pulumi.Input[Optional[_builtins.float]] = None,
+                                         vlan: pulumi.Input[Optional[_builtins.int]] = None,
                                          opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetWirelessConnectionStatsResult]:
     """
     ## Example Usage

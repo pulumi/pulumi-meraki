@@ -171,12 +171,12 @@ def get_switch_dhcp_v4_servers_seen(ending_before: Optional[_builtins.str] = Non
         starting_after=pulumi.get(__ret__, 'starting_after'),
         t0=pulumi.get(__ret__, 't0'),
         timespan=pulumi.get(__ret__, 'timespan'))
-def get_switch_dhcp_v4_servers_seen_output(ending_before: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_switch_dhcp_v4_servers_seen_output(ending_before: pulumi.Input[Optional[_builtins.str]] = None,
                                            network_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                           per_page: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                           starting_after: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                           t0: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                           timespan: pulumi.Input[Optional[Optional[_builtins.float]]] = None,
+                                           per_page: pulumi.Input[Optional[_builtins.int]] = None,
+                                           starting_after: pulumi.Input[Optional[_builtins.str]] = None,
+                                           t0: pulumi.Input[Optional[_builtins.str]] = None,
+                                           timespan: pulumi.Input[Optional[_builtins.float]] = None,
                                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSwitchDhcpV4ServersSeenResult]:
     """
     ## Example Usage

@@ -101,7 +101,7 @@ def get_camera_video_link(serial: Optional[_builtins.str] = None,
         serial=pulumi.get(__ret__, 'serial'),
         timestamp=pulumi.get(__ret__, 'timestamp'))
 def get_camera_video_link_output(serial: pulumi.Input[Optional[_builtins.str]] = None,
-                                 timestamp: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                 timestamp: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCameraVideoLinkResult]:
     """
     ## Example Usage

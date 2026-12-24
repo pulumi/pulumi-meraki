@@ -104,8 +104,8 @@ def get_camera_roles(organization_id: Optional[_builtins.str] = None,
         items=pulumi.get(__ret__, 'items'),
         organization_id=pulumi.get(__ret__, 'organization_id'),
         role_id=pulumi.get(__ret__, 'role_id'))
-def get_camera_roles_output(organization_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            role_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_camera_roles_output(organization_id: pulumi.Input[Optional[_builtins.str]] = None,
+                            role_id: pulumi.Input[Optional[_builtins.str]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCameraRolesResult]:
     """
     ## Example Usage
