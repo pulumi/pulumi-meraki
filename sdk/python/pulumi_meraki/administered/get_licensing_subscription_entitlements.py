@@ -83,7 +83,7 @@ def get_licensing_subscription_entitlements(skuses: Optional[Sequence[_builtins.
     return AwaitableGetLicensingSubscriptionEntitlementsResult(
         item=pulumi.get(__ret__, 'item'),
         skuses=pulumi.get(__ret__, 'skuses'))
-def get_licensing_subscription_entitlements_output(skuses: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
+def get_licensing_subscription_entitlements_output(skuses: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetLicensingSubscriptionEntitlementsResult]:
     """
     ## Example Usage

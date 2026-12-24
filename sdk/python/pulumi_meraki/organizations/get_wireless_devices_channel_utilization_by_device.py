@@ -239,16 +239,16 @@ def get_wireless_devices_channel_utilization_by_device(ending_before: Optional[_
         t0=pulumi.get(__ret__, 't0'),
         t1=pulumi.get(__ret__, 't1'),
         timespan=pulumi.get(__ret__, 'timespan'))
-def get_wireless_devices_channel_utilization_by_device_output(ending_before: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                              interval: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                                              network_ids: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
+def get_wireless_devices_channel_utilization_by_device_output(ending_before: pulumi.Input[Optional[_builtins.str]] = None,
+                                                              interval: pulumi.Input[Optional[_builtins.int]] = None,
+                                                              network_ids: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                                                               organization_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                              per_page: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                                              serials: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
-                                                              starting_after: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                              t0: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                              t1: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                              timespan: pulumi.Input[Optional[Optional[_builtins.float]]] = None,
+                                                              per_page: pulumi.Input[Optional[_builtins.int]] = None,
+                                                              serials: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                                                              starting_after: pulumi.Input[Optional[_builtins.str]] = None,
+                                                              t0: pulumi.Input[Optional[_builtins.str]] = None,
+                                                              t1: pulumi.Input[Optional[_builtins.str]] = None,
+                                                              timespan: pulumi.Input[Optional[_builtins.float]] = None,
                                                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetWirelessDevicesChannelUtilizationByDeviceResult]:
     """
     ## Example Usage

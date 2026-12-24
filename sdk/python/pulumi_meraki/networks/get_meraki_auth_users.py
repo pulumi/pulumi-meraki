@@ -104,8 +104,8 @@ def get_meraki_auth_users(meraki_auth_user_id: Optional[_builtins.str] = None,
         items=pulumi.get(__ret__, 'items'),
         meraki_auth_user_id=pulumi.get(__ret__, 'meraki_auth_user_id'),
         network_id=pulumi.get(__ret__, 'network_id'))
-def get_meraki_auth_users_output(meraki_auth_user_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                 network_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_meraki_auth_users_output(meraki_auth_user_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                 network_id: pulumi.Input[Optional[_builtins.str]] = None,
                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetMerakiAuthUsersResult]:
     """
     ## Example Usage

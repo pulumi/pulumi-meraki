@@ -104,7 +104,7 @@ def get_sm_profiles(network_id: Optional[_builtins.str] = None,
         network_id=pulumi.get(__ret__, 'network_id'),
         payload_types=pulumi.get(__ret__, 'payload_types'))
 def get_sm_profiles_output(network_id: pulumi.Input[Optional[_builtins.str]] = None,
-                           payload_types: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
+                           payload_types: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSmProfilesResult]:
     """
     ## Example Usage

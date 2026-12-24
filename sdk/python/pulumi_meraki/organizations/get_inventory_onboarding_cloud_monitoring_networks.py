@@ -172,11 +172,11 @@ def get_inventory_onboarding_cloud_monitoring_networks(device_type: Optional[_bu
         search=pulumi.get(__ret__, 'search'),
         starting_after=pulumi.get(__ret__, 'starting_after'))
 def get_inventory_onboarding_cloud_monitoring_networks_output(device_type: pulumi.Input[Optional[_builtins.str]] = None,
-                                                              ending_before: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                              ending_before: pulumi.Input[Optional[_builtins.str]] = None,
                                                               organization_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                              per_page: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                                              search: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                              starting_after: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                                                              per_page: pulumi.Input[Optional[_builtins.int]] = None,
+                                                              search: pulumi.Input[Optional[_builtins.str]] = None,
+                                                              starting_after: pulumi.Input[Optional[_builtins.str]] = None,
                                                               opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetInventoryOnboardingCloudMonitoringNetworksResult]:
     """
     ## Example Usage

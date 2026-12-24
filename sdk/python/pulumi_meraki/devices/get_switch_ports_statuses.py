@@ -121,8 +121,8 @@ def get_switch_ports_statuses(serial: Optional[_builtins.str] = None,
         t0=pulumi.get(__ret__, 't0'),
         timespan=pulumi.get(__ret__, 'timespan'))
 def get_switch_ports_statuses_output(serial: pulumi.Input[Optional[_builtins.str]] = None,
-                                     t0: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                     timespan: pulumi.Input[Optional[Optional[_builtins.float]]] = None,
+                                     t0: pulumi.Input[Optional[_builtins.str]] = None,
+                                     timespan: pulumi.Input[Optional[_builtins.float]] = None,
                                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSwitchPortsStatusesResult]:
     """
     ## Example Usage

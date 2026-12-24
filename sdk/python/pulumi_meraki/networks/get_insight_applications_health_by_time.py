@@ -173,10 +173,10 @@ def get_insight_applications_health_by_time(application_id: Optional[_builtins.s
         timespan=pulumi.get(__ret__, 'timespan'))
 def get_insight_applications_health_by_time_output(application_id: pulumi.Input[Optional[_builtins.str]] = None,
                                                    network_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                   resolution: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                                   t0: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                   t1: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                   timespan: pulumi.Input[Optional[Optional[_builtins.float]]] = None,
+                                                   resolution: pulumi.Input[Optional[_builtins.int]] = None,
+                                                   t0: pulumi.Input[Optional[_builtins.str]] = None,
+                                                   t1: pulumi.Input[Optional[_builtins.str]] = None,
+                                                   timespan: pulumi.Input[Optional[_builtins.float]] = None,
                                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetInsightApplicationsHealthByTimeResult]:
     """
     ## Example Usage

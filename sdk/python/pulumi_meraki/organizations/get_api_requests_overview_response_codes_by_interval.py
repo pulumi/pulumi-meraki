@@ -239,16 +239,16 @@ def get_api_requests_overview_response_codes_by_interval(admin_ids: Optional[Seq
         timespan=pulumi.get(__ret__, 'timespan'),
         user_agent=pulumi.get(__ret__, 'user_agent'),
         version=pulumi.get(__ret__, 'version'))
-def get_api_requests_overview_response_codes_by_interval_output(admin_ids: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
-                                                                interval: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                                                operation_ids: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
+def get_api_requests_overview_response_codes_by_interval_output(admin_ids: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                                                                interval: pulumi.Input[Optional[_builtins.int]] = None,
+                                                                operation_ids: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                                                                 organization_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                                source_ips: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
-                                                                t0: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                                t1: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                                timespan: pulumi.Input[Optional[Optional[_builtins.float]]] = None,
-                                                                user_agent: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                                version: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+                                                                source_ips: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
+                                                                t0: pulumi.Input[Optional[_builtins.str]] = None,
+                                                                t1: pulumi.Input[Optional[_builtins.str]] = None,
+                                                                timespan: pulumi.Input[Optional[_builtins.float]] = None,
+                                                                user_agent: pulumi.Input[Optional[_builtins.str]] = None,
+                                                                version: pulumi.Input[Optional[_builtins.int]] = None,
                                                                 opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetApiRequestsOverviewResponseCodesByIntervalResult]:
     """
     ## Example Usage

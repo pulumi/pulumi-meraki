@@ -103,8 +103,8 @@ def get_sm_devices_security_centers(device_id: Optional[_builtins.str] = None,
         device_id=pulumi.get(__ret__, 'device_id'),
         items=pulumi.get(__ret__, 'items'),
         network_id=pulumi.get(__ret__, 'network_id'))
-def get_sm_devices_security_centers_output(device_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                           network_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_sm_devices_security_centers_output(device_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                           network_id: pulumi.Input[Optional[_builtins.str]] = None,
                                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetSmDevicesSecurityCentersResult]:
     """
     ## Example Usage

@@ -239,16 +239,16 @@ def get_wireless_channel_utilization_history(ap_tag: Optional[_builtins.str] = N
         t0=pulumi.get(__ret__, 't0'),
         t1=pulumi.get(__ret__, 't1'),
         timespan=pulumi.get(__ret__, 'timespan'))
-def get_wireless_channel_utilization_history_output(ap_tag: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    auto_resolution: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                                                    band: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    client_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    device_serial: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_wireless_channel_utilization_history_output(ap_tag: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    auto_resolution: pulumi.Input[Optional[_builtins.bool]] = None,
+                                                    band: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    client_id: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    device_serial: pulumi.Input[Optional[_builtins.str]] = None,
                                                     network_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                    resolution: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                                                    t0: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    t1: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                                                    timespan: pulumi.Input[Optional[Optional[_builtins.float]]] = None,
+                                                    resolution: pulumi.Input[Optional[_builtins.int]] = None,
+                                                    t0: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    t1: pulumi.Input[Optional[_builtins.str]] = None,
+                                                    timespan: pulumi.Input[Optional[_builtins.float]] = None,
                                                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetWirelessChannelUtilizationHistoryResult]:
     """
     ## Example Usage

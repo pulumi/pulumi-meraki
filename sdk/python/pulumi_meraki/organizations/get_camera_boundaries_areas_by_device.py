@@ -104,7 +104,7 @@ def get_camera_boundaries_areas_by_device(organization_id: Optional[_builtins.st
         organization_id=pulumi.get(__ret__, 'organization_id'),
         serials=pulumi.get(__ret__, 'serials'))
 def get_camera_boundaries_areas_by_device_output(organization_id: pulumi.Input[Optional[_builtins.str]] = None,
-                                                 serials: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = None,
+                                                 serials: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                                                  opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCameraBoundariesAreasByDeviceResult]:
     """
     ## Example Usage
